@@ -1,0 +1,91 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: var(--size-8);
+  font-family: var(--font-body);
+  border-radius: var(--size-4);
+  margin: auto auto; /* Centrerer kortet horisontalt inde i hvert fragment*/
+}
+
+.link {
+  text-decoration: none;
+}
+
+.imageContainer {
+  width: 100%;
+  max-height: 346px;
+  max-width: 276px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  background-color: var(--primary-100);
+  aspect-ratio: 1 / 1;
+}
+
+.productImage {
+  object-fit: contain;
+  width: 100%;
+  height: 100%;
+}
+
+.title {
+  margin-top: var(--size-10);
+  text-align: center;
+  font-weight: var(--body-bold-20-weight);
+  font-size: var(--body-bold-20-size);
+  color: var(--grey-1000);
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+.price {
+  text-align: center;
+  font-weight: var(--body-medium-20-weight);
+  font-size: var(--body-medium-20-size);
+  color: var(--grey-500);
+}
+
+.actions {
+  text-align: center;
+}
+
+.divider {
+  max-width: 276px;
+  margin: var(--size-24) auto;
+  display: var(--divider-display, block);
+}
+
+@media (min-width: 768px) {
+  .card {
+    max-width: 276px;
+  }
+
+  .imageContainer {
+    max-height: 346px;
+  }
+
+  .title {
+    text-align: left;
+  }
+
+  .price {
+    text-align: left;
+  }
+
+  .actions {
+    text-align: left;
+  }
+
+  .imageContainer {
+    border: 1px solid var(--grey-100);
+    border-radius: var(--size-4);
+    background-color: var(--grey-50);
+  }
+}
+@media (min-width: 824px) {
+  .divider {
+    display: none;
+  }
+}
